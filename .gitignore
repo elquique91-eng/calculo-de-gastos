@@ -1,0 +1,25 @@
+# Base de datos local y archivos generados
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Editores / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
